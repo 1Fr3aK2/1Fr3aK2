@@ -178,7 +178,7 @@ Custom UNIX shell implementation inspired by bash.
 
 LinkedIn: https://www.linkedin.com/in/rafaelmatos-
 
-Email: [raamorim@student.42lisboa.com](mailto:raamorim@student.42lisboa.com)
+Email: [rafael.joao.amorim.matos@gmail.com](mailto:rafael.joao.amorim.matos@gmail.com)
 
 ---
 
