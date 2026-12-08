@@ -39,11 +39,13 @@ I enjoy working close to the machine — understanding processes, memory, networ
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### Security & Infrastructure
+### Security, Data & Infrastructure
 
 ![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![ModSecurity](https://img.shields.io/badge/ModSecurity_+_OWASP_CRS-000000?style=for-the-badge&logo=owasp&logoColor=white)
 ![Vault](https://img.shields.io/badge/Vault-000000?style=for-the-badge&logo=vault&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Elastic Stack](https://img.shields.io/badge/Elastic_Stack-005571?style=for-the-badge&logo=elastic&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
@@ -130,47 +132,24 @@ Custom UNIX shell implementation inspired by bash.
 
 ---
 
-## 🔬 What's Next
+## 🔬 Current Focus & Next Milestones
 
-* 42 specialization projects focused on security
-* Security-focused certifications
-
----
-
-## 🧠 Current Learning Focus
-
-* Advanced C++
-* Networking and HTTP internals
-* Honeypots and threat detection
-* Linux capabilities and container hardening
-* WAF, secrets management and secure infrastructure
-* Authentication and web security
-* Secure software architecture
+* ✅ Completed the **42 Lisboa Common Core** (Software Engineering, Systems & Security)
+* Advancing into **42 specialization projects** focused on security and systems
+* Pursuing **industry security certifications** and deepening **vulnerability research** fundamentals
+* Expanding a **personal cybersecurity lab** (honeypots, threat detection & traffic analysis)
+* Designing **secure-by-default architectures**: container hardening, WAF tuning, secrets management & observability
 
 ---
 
-## 🎯 Goals
+## 🔎 Core Areas of Interest
 
-* ✅ Finish 42 Common Core
-* Complete the 42 specialization projects focused on security
-* Earn security-focused certifications
-* Deepen networking and security knowledge
-* Build custom security tools in C/C++
-* Create a personal cybersecurity lab
-* Explore vulnerability research fundamentals
-* Build a career in cybersecurity and security engineering
-
----
-
-## 🔎 Areas of Interest
-
-* Systems Programming
-* Backend Engineering
-* Network Security
-* Secure Software Development
-* Linux Internals
-* Reverse Engineering (beginner level)
-* Offensive Security (long-term goal)
+* Software & Systems Engineering
+* System Architecture & DevOps
+* Application & Infrastructure Security
+* Linux Internals & Networking
+* Threat Detection & Security Operations
+* Reverse Engineering & Offensive Security
 
 ---
 
